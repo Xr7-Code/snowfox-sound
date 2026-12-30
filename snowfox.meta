@@ -1,0 +1,3 @@
+CMD_NAME="sound"
+DESCRIPTION="System-wide sound profiles: concert hall, cathedral, club, cinema, bass"
+VERSION="1.0.0"
